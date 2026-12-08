@@ -1,1 +1,1 @@
-# Ai Image Editor.
+# Ai Image Editor
